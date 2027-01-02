@@ -3,6 +3,13 @@
 **17 PDFs · 535 pages · 15 QPCP discussions**  
 27 December 2026 – 1 January 2027
 
+**[Download the consolidated research PDF](https://raw.githubusercontent.com/nareshgoud274/qpcp-proofs-contrib/a1a56574bdb77dbeeaf5eb2fc11092c5eadd6c08/Quantum-PCP-consolidated.pdf)** · 562 pages · 2 January 2027
+
+The volume includes the 17 reports in full. Use the contents on page 4 to open a report or its file record. Pages 11–27 link to the discussions, Lean proofs and reproduction archives and give all 51 original SHA-256 hashes. The PDF also embeds the 17 Lean sources and their shared checksum list. Page 10 explains how to verify the files.
+
+**Consolidated PDF SHA-256**  
+`3c1ff401608e2bcca1d80dc190ce88cfd3d105003cf270c6d3076559fbd9b765`
+
 These reports study how quantum verifiers read a witness, enforce a computation and preserve a gap between acceptance and rejection. They are unreviewed research contributions to the [Quantum PCP project](https://qpcpconjecture.github.io/qpcp-proofs/). The conjecture remains open.
 
 Each title opens the PDF cited in the linked discussion. **Lean** opens its standalone proof source. **ZIP** downloads the complete reproduction package for that report.
